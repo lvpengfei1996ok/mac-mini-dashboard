@@ -1,0 +1,156 @@
+#machine{height:100%;padding:0 3.8vw;display:grid;grid-template-rows:9% 22% 1.7% 40% 1.7% 19% 6.6%;background:radial-gradient(ellipse at 55% -40%,#1a3544,transparent 68%),#09121d;color:#f1f6fb;font-size:2.2vmin;overflow:hidden}
+#machine button{text-align:left}
+#machine .line,#storage,.machineHead,.cardTitle,.netValues,.historyLine{display:flex;align-items:center}
+.machineHead{justify-content:space-between}
+.machineHead h1{font-size:3.8vmin;font-weight:600;letter-spacing:-.045em;margin:0 .75em 0 0}
+#machineStatus{font-size:1.85vmin;color:#afc6d4}
+#machineStatus:before{content:"";display:inline-block;vertical-align:.08em;width:.58em;height:.58em;border-radius:50%;background:#f6af74;margin-right:.5em}
+.live #machineStatus:before{background:#67ebbf;box-shadow:0 0 9px #4dd8ae77}
+#machineDate{color:#b5c6d5;font-size:2vmin}
+#machineTime{font-size:3.45vmin;letter-spacing:-.025em;font-weight:500;margin:0 .8em 0 .55em}
+#backHome{display:flex;align-items:center;padding:.58em .85em;color:#d0e2ef;font-size:2vmin;border:1px solid #ffffff23;border-radius:.7em;background:#ffffff06;min-height:40px}
+#backHome svg,.cardTitle svg,#storage svg{width:1.22em;height:1.22em;margin-right:.45em;flex:none}
+#powerBox{border-radius:2.7vmin;background:radial-gradient(ellipse at 92% 10%,#36586977,transparent 66%),linear-gradient(102deg,#123033,#142639 78%);border:1px solid #79cfdb30;position:relative;overflow:hidden;display:flex;align-items:center}
+#powerBox:before{content:"";position:absolute;right:0;top:0;width:40%;height:100%;background:radial-gradient(#a5d3ee25 .8px,transparent 1px) 0 0/1.65vmin 1.65vmin;pointer-events:none}
+#miniArt{position:absolute;right:1.6%;top:7%;width:32%;height:88%;pointer-events:none}
+.powerSide,.dailySide{display:flex;flex-direction:column;justify-content:center;height:100%;position:relative}
+.powerSide{width:34%;padding:0 3.75%}
+.dailySide{width:36%;padding-left:4%}
+.dailySide:before{content:"";height:63%;width:1px;background:#ffffff1c;position:absolute;left:0;top:18%}
+.powerLabel,.cardTitle{display:flex;align-items:center;font-size:2.22vmin;font-weight:500;color:#cfdeea}
+.powerLabel svg{margin-right:.45em;width:1.14em;height:1.14em}
+.powerSide .powerLabel{color:#80ebcb}
+#machine .heroValue{font-size:6.2vmin;font-weight:520;letter-spacing:-.035em;margin:.35vh 0 .55vh;line-height:1.12;white-space:nowrap}
+#machine .heroValue small{font-size:.46em;font-weight:400;letter-spacing:0;margin-left:.15em;color:#c5d9e3}
+.powerGraph,.energySub{height:3.5vh;display:flex;align-items:center}
+.powerGraph canvas{width:100%;height:100%}
+.energySub{font-size:1.87vmin;color:#aec8d4;white-space:nowrap}
+.energySub .chev{margin-left:.65em}
+#metricsGrid{grid-row:4;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));grid-gap:1.65vmin}
+.tile{background:linear-gradient(145deg,#162536,#111e2d);border:1px solid #ffffff10;border-radius:2.35vmin;display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;padding:2.45vmin 2.85vmin 1.85vmin;overflow:hidden;min-width:0}
+.cardTitle{font-size:2.16vmin;line-height:1.2}
+.cardTitle svg{color:var(--tone)}
+.cardTitle small{font-size:1.76vmin;letter-spacing:0;color:#95abbe;margin-left:auto;font-weight:400}
+.tile strong{font-size:4.8vmin;line-height:1.1;font-weight:500;letter-spacing:-.035em;white-space:nowrap}
+.tile strong small{font-size:.54em;font-weight:450;letter-spacing:0;color:#b5c9da;margin-left:.15em}
+.tile .trace{display:block;height:32%;width:100%;position:relative;background:linear-gradient(180deg,transparent 49%,#ffffff0b 50%,transparent 52%);border-bottom:1px solid #ffffff0d}
+.trace canvas{width:100%;height:100%;position:absolute;top:0;left:0}
+.netValues{justify-content:space-between;min-height:5.28vmin}
+.netValues strong{font-size:2.9vmin}
+.netValues strong small{font-size:.5em}
+.netValues strong:before{font-size:.72em;vertical-align:.12em;padding-right:.15em}
+#bigDown:before{content:"↓";color:#7edabe}
+#bigUp:before{content:"↑";color:#ffd38d}
+#storage{grid-row:7;color:#a9bed0;font-size:1.95vmin;white-space:nowrap}
+#drive{height:.68vmin;background:#26384b;flex:1;border-radius:5px;overflow:hidden;margin:0 1.6em}
+#drive i{display:block;width:0;height:100%;background:linear-gradient(90deg,#528ccb,#91c6ed);border-radius:inherit}
+#storage .end{margin-left:1.6em;color:#87bee8}
+#historyList{border-top:1px solid #ffffff16}
+.historyLine{min-height:44px;justify-content:space-between;font-size:16px}
+.historyLine span:first-child{width:18%}
+.historyLine .bar{height:7px;flex:1;border-radius:5px;background:#263d50;overflow:hidden}
+.historyLine .bar i{display:block;height:100%;background:#79dec4;border-radius:5px}
+.historyLine .sum{min-width:85px;text-align:right}
+.historyLine small{color:#abc0d6;width:23%;text-align:right}
+@media(orientation:portrait){
+ #machine{grid-template-rows:7.5% 17% 1.4% 50% 1.4% 16.5% 6.2%}
+ #metricsGrid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr))}
+ .dailySide{width:40%;padding-left:3%}.powerSide{width:34%;padding:0 3%}
+ #machine .heroValue{font-size:5.9vmin}
+ #miniArt{width:28%;right:.5%}
+ .energySub{font-size:1.8vmin}
+ .machineHead h1{font-size:3.6vmin}
+ .tile{padding:2.6vmin 3vmin 2vmin}
+ .powerGraph,.energySub{height:3.4vh}
+}
+@media(max-width:560px) and (orientation:portrait){
+ #machine{grid-template-rows:9% 17% 1.5% 50% 1.5% 15% 6%}
+ .machineHead h1{font-size:5vw;margin-right:.5em}#machineStatus,#machineDate,#storage{font-size:2.7vw}#machineTime{font-size:4vw}
+ #backHome{font-size:3vw;padding:.5em}#backHome svg,#miniArt,#drive{display:none}
+ .powerSide,.dailySide{width:50%;padding:0 5%}#machine .heroValue{font-size:8.4vw}
+ .powerLabel,.cardTitle{font-size:3.4vw}.energySub,.cardTitle small{font-size:2.55vw}
+ .tile{padding:4vw 3vw}.tile strong{font-size:6.8vw}.netValues strong{font-size:3.9vw}
+ .netValues strong small{display:block;font-size:2.6vw}
+ #storage{justify-content:space-between}#storage .end{margin-left:0}
+}
+.chipModel{font-size:1.75vmin;font-weight:600;color:#95dcda;background:#7bdace12;border:1px solid #7bdace3d;border-radius:.5em;padding:.16em .5em;margin:0 1.2em 0 -.65em}
+.wattMeta{font-size:1.77vmin;line-height:1.3;color:#abc6d1;margin-top:.6vh;white-space:nowrap}
+#energyCompare{font-size:2.05vmin;color:#d1e2ef}
+.cardStats{display:flex;justify-content:space-between;align-items:center;white-space:nowrap;color:#9bb2c5;font-size:1.65vmin;font-weight:400}
+.tile .trace{height:29%}
+.tile{padding-top:1.55vmin;padding-bottom:1.35vmin}
+.tile strong{font-size:4.5vmin}
+.netValues strong{font-size:2.8vmin}
+#metricsGrid .tile{cursor:pointer}
+.chartTabs,.focusStats{display:flex;justify-content:space-between}
+.chartTabs{background:#0b192b;padding:4px;border-radius:12px;margin:0 0 16px}
+.chartTabs button{font-size:16px;flex:1;height:38px;border-radius:9px;color:#a7bcd2}
+.chartTabs button[aria-pressed=true]{color:#fff;background:#304963}
+.chartLegend,.chartAxes{display:flex;align-items:center;justify-content:space-between}
+.chartLegend{font-size:18px;color:var(--tone)}
+.chartLegend span,.chartAxes{font-size:13px;color:#abbfd2}
+#focusChart{height:14vh;width:100%;display:block;border-bottom:1px solid #ffffff20;background:linear-gradient(transparent 49%,#ffffff10 50%,transparent 51%);margin:12px 0 6px}
+.focusStats{margin:14px 0 8px;padding:12px 0;border-top:1px solid #ffffff20;border-bottom:1px solid #ffffff20}
+.focusStats div{flex:1;font-size:14px;color:#a4bad1}
+.focusStats strong{display:block;font-size:16px;color:white;margin-top:4px;font-weight:500}
+.focusData{font-size:16px}
+.focusData .pair{min-height:39px}
+.focusData .pair span{color:#ccdeed}
+.coreGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-gap:10px 15px;padding:5px 0}
+.coreGrid>div{font-size:14px;color:#91abc1}
+.coreGrid strong{float:right;color:#ecf4ff;font-weight:500}
+.meter{background:#253e58;border-radius:4px;overflow:hidden;height:5px;margin-top:4px;clear:both}
+.meter i{display:block;height:100%;background:var(--tone)}
+@media(orientation:portrait){
+ .wattMeta{font-size:1.65vmin}
+ .cardStats{font-size:1.85vmin}
+}
+@media(max-width:560px) and (orientation:portrait){
+ .chipModel{display:none}
+ .cardStats,.wattMeta{font-size:2.35vw}
+ #energyCompare{font-size:2.8vw}
+ .tile strong{font-size:6.7vw}.netValues strong{font-size:4vw}
+ .cardStats{letter-spacing:-.02em}
+ .focusStats strong{font-size:12px}
+ .focusData .pair span{font-size:13px}
+}
+@media(max-height:740px){
+ .chartTabs{margin-bottom:9px}
+ .focusStats{margin:8px 0;padding:8px 0}
+ .coreGrid{grid-gap:7px 12px}
+ #focusChart{height:12vh;margin-top:7px}
+}
+@media(max-width:560px) and (orientation:portrait){
+ .cardStats{font-size:2.15vw}
+ .wattMeta{font-size:2.1vw}
+}
+#processGrid{grid-row:6;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-gap:1.65vmin}
+.leaders{display:flex;flex-direction:column;align-items:stretch;min-width:0;padding:1.55vmin 2.7vmin 1.15vmin;border:1px solid #ffffff10;border-radius:2.35vmin;background:linear-gradient(145deg,#162536,#111e2d)}
+#cpuLeaders{--tone:#86bdff}
+#ramLeaders{--tone:#c5a6ff}
+.leaders .cardTitle{color:var(--tone);margin-bottom:.75vmin}
+.leaderList{display:flex;flex-direction:column;flex:1;min-height:0;font-size:1.96vmin}
+.leaderRow{display:flex;align-items:center;flex:1;min-width:0;white-space:nowrap}
+.leaderRow+.leaderRow{border-top:1px solid #ffffff0c}
+.rank{font-size:.88em;color:var(--tone);font-weight:600;width:1.6em;flex:none}
+.processName{overflow:hidden;text-overflow:ellipsis;color:#e0ebf5}
+.processPid,.leaderEmpty{color:#91a9bd;font-size:.8em}
+.processPid{margin-left:auto;padding-left:.7em;flex:none}
+.leaderRow strong{color:var(--tone);font-size:1.03em;font-weight:550;flex:none;text-align:right;min-width:5.2em}
+.leaderEmpty{margin:auto}
+#processDetail{font-size:17px;--tone:#9ccfff}
+#processDetail .leaderRow{min-height:65px;padding:9px 0;flex-wrap:wrap}
+#processDetail .processName{width:calc(100% - 2em);white-space:normal;word-break:break-word}
+#processDetail .processPid{margin:0 auto 0 1.8em;padding:0;display:block}
+@media(orientation:portrait){
+ .leaders{padding-left:2vmin;padding-right:2vmin}
+ .leaderList{font-size:2vmin}
+ .leaders .processPid{display:none}
+ .leaders strong{margin-left:auto}
+}
+@media(max-width:560px) and (orientation:portrait){
+ .leaderList{font-size:2.65vw}
+ .leaders .cardTitle{font-size:3vw}
+ .leaders .cardTitle small{display:none}
+ .rank{width:1.25em}
+}

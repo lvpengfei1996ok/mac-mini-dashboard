@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<title>山时</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="山时">
+<meta name="theme-color" content="#0b1625">
+<link rel="apple-touch-icon" href="/icon.png"><link rel="icon" href="/icon.png">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/machine.css">
+</head><body>
+<section id="machine" hidden aria-label="Mac mini 状态面板">
+ <div class="machineHead">
+  <div class="line"><h1>Mac mini</h1><span class="chipModel" id="chipModel" hidden></span><span id="machineStatus">连接中</span></div>
+  <div class="line"><span id="machineDate"></span><span id="machineTime"></span>
+   <button id="backHome"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M2 20 10 6l5 8 3-4 5 10Z"/><circle cx="18" cy="5" r="2"/></svg>山景</button>
+  </div>
+ </div>
+ <button id="powerBox" aria-label="查看每日用电记录">
+  <span class="powerSide">
+   <span class="powerLabel"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 1 3 14h7l-1 9 12-14h-8z"/></svg>实时功耗</span>
+   <span class="heroValue" id="bigPower">—</span>
+   <span class="powerGraph"><canvas id="powerPlot"></canvas></span>
+   <span class="wattMeta" id="wattMeta"></span>
+  </span>
+  <span class="dailySide">
+   <span class="powerLabel">今日用电<span class="chev">›</span></span>
+   <span class="heroValue" id="bigEnergy">—</span>
+   <span class="energySub" id="energyCompare"></span>
+   <span class="wattMeta" id="energyCaption">正在采样</span>
+  </span>
+  <img id="miniArt" src="/mini.svg" alt="">
+ </button>
+ <div id="metricsGrid"></div>
+ <div id="processGrid">
+  <button id="cpuLeaders" class="leaders">
+   <span class="cardTitle">CPU 占用前三<small>单核 100% ›</small></span>
+   <span id="cpuRows" class="leaderList"></span>
+  </button>
+  <button id="ramLeaders" class="leaders">
+   <span class="cardTitle">内存占用前三<small>驻留内存 ›</small></span>
+   <span id="ramRows" class="leaderList"></span>
+  </button>
+ </div>
+ <button id="storage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 14 5 5h14l3 9"/><rect x="2" y="13" width="20" height="7" rx="2.5"/><path d="M6 16.5h2m2 0h2"/></svg>内置磁盘<span id="drive"><i id="diskFill"></i></span><span id="diskText">—</span><span class="end">运行详情 ›</span></button>
+</section>
+<main>
+<section id="sky">
+<canvas id="view" aria-hidden="true"></canvas>
+<button id="dateBtn" class="clock">
+<span id="time">--:--</span>
+<span class="date"><span id="date"></span><b id="week"></b></span>
+<span id="lunar"></span>
+</button>
+<button id="now" aria-label="天气详情和位置">
+<span class="place"><span id="pin"></span><span id="city">上海</span><span class="chev">›</span></span>
+<span class="reading"><span id="symbol"></span><span id="degrees">--°</span></span>
+<span id="desc">正在获取天气</span>
+<span id="details"></span>
+</button>
+<button id="settings" aria-label="面板设置"></button>
+</section>
+<section class="below">
+<article class="agenda"><header><button id="listBtn">近期日程 <span class="chev">›</span></button><button id="add" aria-label="添加日程">＋</button></header>
+<div id="events"></div></article>
+<article class="forecast"><header><button id="weatherBtn">五日天气 <span class="chev">›</span></button><button id="stamp"></button></header><div id="days"></div></article>
+</section>
+<button id="monitor" hidden aria-label="打开 Mac mini 独立面板">
+ <span class="host"><span><i id="led"></i>Mac mini</span><small id="health">连接中</small></span>
+ <span class="gauge cpu"><span>CPU</span><strong id="cpu">—</strong><canvas aria-hidden="true" id="cpuPlot"></canvas></span>
+ <span class="gauge temp"><span>CPU 温度</span><strong id="temp">—</strong><canvas aria-hidden="true" id="tempPlot"></canvas></span>
+ <span class="gauge gpu"><span>GPU</span><strong id="gpu">—</strong><canvas aria-hidden="true" id="gpuPlot"></canvas></span>
+ <span class="gauge ram"><span>内存</span><strong id="ram">—</strong><canvas aria-hidden="true" id="ramPlot"></canvas></span>
+ <span class="gauge fan"><span>风扇</span><strong id="fan">—</strong><canvas aria-hidden="true" id="fanPlot"></canvas></span>
+ <span class="gauge down"><span>↓ 下载</span><strong id="down">—</strong><canvas aria-hidden="true" id="downPlot"></canvas></span>
+ <span class="gauge up"><span>↑ 上传</span><strong id="up">—</strong><canvas aria-hidden="true" id="upPlot"></canvas></span>
+</button>
+</main>
+<div id="shade" hidden><section role="dialog" aria-modal="true" aria-labelledby="heading" id="dialog"><header><strong id="heading"></strong><button id="close" aria-label="关闭">×</button></header><div id="body"></div></section></div>
+<div id="toast" hidden></div>
+<script src="/lunar.js"></script><script src="/art.js"></script><script src="/agenda.js"></script><script src="/app.js"></script>
+<script src="/machine.js"></script><script src="/monitor.js"></script>
+</body></html>

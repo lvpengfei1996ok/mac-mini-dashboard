@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 196">
+<defs>
+<linearGradient id="top" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fbffff"/><stop offset=".4" stop-color="#cfd7de"/><stop offset="1" stop-color="#99a8b6"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#677987"/><stop offset=".028" stop-color="#acbbc6"/><stop offset=".07" stop-color="#8b9ca9"/><stop offset=".60" stop-color="#657581"/><stop offset=".67" stop-color="#445562"/><stop offset=".72" stop-color="#384957"/><stop offset=".98" stop-color="#4c6071"/><stop offset="1" stop-color="#293c4c"/></linearGradient>
+<radialGradient id="s"><stop stop-color="#020914" stop-opacity=".95"/><stop offset="1" stop-color="#050f1c" stop-opacity="0"/></radialGradient>
+<linearGradient id="foot"><stop stop-color="#0b1219"/><stop offset=".55" stop-color="#243039"/><stop offset="1" stop-color="#080e15"/></linearGradient>
+</defs>
+<ellipse cx="168" cy="158" rx="161" ry="37" fill="url(#s)" transform="rotate(3 168 158)"/>
+<path fill="url(#foot)" d="M49 109v25c0 49 228 58 230-7V103Z"/>
+<path fill="url(#edge)" d="M21 55v70q0 12 22 17l139 30q22 5 41-4l73-37q12-6 12-15V46Z"/>
+<g transform="translate(0 -7)">
+<path fill="url(#top)" stroke="#e3edf4" stroke-width=".8" d="M32 53 112 19Q128 12 148 15L289 39Q321 45 299 58L220 97Q205 105 184 100L41 72Q8 65 32 53Z"/>
+<path fill="none" stroke="#edfbff" stroke-opacity=".6" d="m28 67 12 5 145 29q19 4 33-3"/>
+</g>
+<g transform="matrix(1 .205 0 1 36 100)">
+<g stroke="#adbbc6" stroke-width="1.3" fill="#0d141a"><rect x="21.5" y="-7.5" width="8" height="21" rx="4"/><rect x="50.5" y="-7.5" width="8" height="21" rx="4"/><circle cx="137" cy="3" r="4.6"/></g>
+<path stroke="#657786" stroke-width="1.65" stroke-linecap="round" d="M25.5-3.5v13M54.5-3.5v13"/>
+<circle cx="118" cy="3" r="2.9" fill="#e1ffff" opacity=".24"/><circle cx="118" cy="3" r="1.4" fill="#fff"/>
+</g>
+<g transform="matrix(.72 .14 -.37 .34 156 50)" fill="#36444f">
+<path d="M-36 17 -8 -25 4 -6 14 -17 37 17Z"/><circle cx="26" cy="-20" r="7"/>
+</g>
+</svg>

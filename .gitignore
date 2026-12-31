@@ -1,0 +1,16 @@
+node_modules/
+.runtime/
+*.app/
+.DS_Store
+.env
+.env.*
+*.mobileconfig
+*.log
+*.pem
+*.key
+*.ics
+*.node
+*.plist
+*.png
+!static/icon.png
+!docs/dashboard.png
